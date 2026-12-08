@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-labelledby="t d"><title id="t">06 CONNECT: Let&#x27;s build something worth explaining.</title><desc id="d">06 CONNECT: Let&#x27;s build something worth explaining.</desc><defs><linearGradient id="l" gradientUnits="userSpaceOnUse" x1="40" x2="1160"><stop offset="0" stop-color="#5EEAD4"/><stop offset=".5" stop-color="#2A3558"/><stop offset="1" stop-color="#2A3558" stop-opacity="0"/></linearGradient></defs><style>
+.serif{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.in{animation:in 1s cubic-bezier(.16,1,.3,1) both}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@keyframes trace{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes type{from{width:0}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><text x="40" y="38" class="mono" font-size="14" fill="#93A0C4" text-anchor="start" letter-spacing="3"><tspan fill="#5EEAD4">06</tspan>  CONNECT</text><text x="1160" y="38" class="mono" font-size="13" fill="#5B6A94" text-anchor="end" letter-spacing="2">OPEN TO WORK</text><g class="in" style="animation-delay:0.10s"><text x="40" y="92" class="serif" font-size="48" fill="#E8ECF8" text-anchor="start" letter-spacing="-1">Let&#x27;s build something <tspan font-style="italic" fill="#5EEAD4">worth explaining.</tspan></text></g><line x1="40" y1="116" x2="1160" y2="116" stroke="url(#l)" stroke-width="1.5" stroke-dasharray="1200" stroke-dashoffset="1200" style="animation:draw 1.6s cubic-bezier(.65,0,.35,1) .3s forwards"/><circle r="3.5" fill="#5EEAD4"><animateMotion dur="1.6s" begin=".3s" fill="freeze" path="M40 116 L1160 116"/></circle></svg>
